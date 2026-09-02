@@ -10,4 +10,8 @@ AI learning repo
 
 - https://youtu.be/F0GQ0l2NfHA?si=3biiURCNPZAXYKCF
 
-- https://youtu.be/F0GQ0l2NfHA?si=oPwGOhSMMxuCFd3J 
+- https://youtu.be/F0GQ0l2NfHA?si=oPwGOhSMMxuCFd3J
+
+original repo -> https://github.com/entbappy/Generative-AI-Mastery-Resources
+
+- https://youtu.be/mEsleV16qdo?si=4QrWCTXidJreHeQw
