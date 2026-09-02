@@ -187,4 +187,6 @@ pyrightconfig.json
 pyvenv.cfg
 pip-selfcheck.json
 
+IMDB_Dataset.csv
+
 # End of https://www.toptal.com/developers/gitignore/api/python,venv,dotenv

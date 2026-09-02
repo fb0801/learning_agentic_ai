@@ -1,20 +1,47 @@
+# Core
+python-dotenv
+
+# OpenAI
 openai
-langchain
-langchain-community
-langchain-openai
+tiktoken
+
+# HuggingFace
 huggingface_hub
 transformers
 datasets
+accelerate
+sentencepiece
+
+# PyTorch (Mac optimised)
+--extra-index-url https://download.pytorch.org/whl/cpu
 torch
-sentence-transformers
+torchvision
+
+# LangChain
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-aws
+
+# Vector Databases
 chromadb
 pinecone-client
 weaviate-client
+
+# LlamaIndex
 llama-index
-google-cloud-aiplatform
-boto3
-chainlit
+
+# Apps & Deployment
 streamlit
-python-dotenv
-tiktoken
+chainlit
+
+# Document loaders
 pypdf
+unstructured
+
+# AWS
+boto3
+
+# Google Cloud
+google-cloud-aiplatform
