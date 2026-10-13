@@ -45,3 +45,18 @@ boto3
 
 # Google Cloud
 google-cloud-aiplatform
+
+
+jupyterlab>=4.0
+notebook>=7.0
+ipykernel
+ipywidgets
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+requests
+openpyxl
+python-dotenv

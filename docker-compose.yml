@@ -1,0 +1,12 @@
+services:
+  jupyter:
+    build: .
+    container_name: jupyter-lab
+    ports:
+      # Bound to localhost only, since token/password auth is disabled
+      - "127.0.0.1:8888:8888"
+    volumes:
+      - ./notebooks:/workspace
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+    restart: unless-stopped
