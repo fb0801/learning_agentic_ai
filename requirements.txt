@@ -60,3 +60,4 @@ scikit-learn
 requests
 openpyxl
 python-dotenv
+textblob
