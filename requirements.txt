@@ -63,3 +63,5 @@ python-dotenv
 textblob
 emoji
 spacy
+gensim
+plotly
