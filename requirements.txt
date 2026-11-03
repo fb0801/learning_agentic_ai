@@ -65,3 +65,6 @@ emoji
 spacy
 gensim
 plotly
+tensorflow
+keras
+tf_keras

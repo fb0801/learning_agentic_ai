@@ -25,3 +25,5 @@ original repo -> https://github.com/entbappy/Generative-AI-Mastery-Resources
 - https://youtu.be/mEsleV16qdo?si=4QrWCTXidJreHeQw
 
 - https://www.kaggle.com/datasets/khulasasndh/game-of-thrones-books
+
+- https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
