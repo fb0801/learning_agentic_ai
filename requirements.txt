@@ -1,0 +1,70 @@
+# Core
+python-dotenv
+
+# OpenAI
+openai
+tiktoken
+
+# HuggingFace
+huggingface_hub
+transformers
+datasets
+accelerate
+sentencepiece
+
+# PyTorch (Mac optimised)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+
+# LangChain
+langchain
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-aws
+
+# Vector Databases
+chromadb
+pinecone-client
+weaviate-client
+
+# LlamaIndex
+llama-index
+
+# Apps & Deployment
+streamlit
+chainlit
+
+# Document loaders
+pypdf
+unstructured
+
+# AWS
+boto3
+
+# Google Cloud
+google-cloud-aiplatform
+
+
+jupyterlab>=4.0
+notebook>=7.0
+ipykernel
+ipywidgets
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+requests
+openpyxl
+python-dotenv
+textblob
+emoji
+spacy
+gensim
+plotly
+tensorflow
+keras
+tf_keras
